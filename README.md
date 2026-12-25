@@ -46,4 +46,5 @@ newman run collection/ecommerce-api-flow.postman_collection.json -e environment/
 - Why tokens must never be committed to a public repository
 
 ## Author
-Sunil, QA Engineer. LinkedIn:https://www.linkedin.com/in/sunil-kumar-singh-298a141a2/
+Sunil, QA Engineer.postman, api-testing, qa-automation. 
+LinkedIn:https://www.linkedin.com/in/sunil-kumar-singh-298a141a2/
